@@ -1,0 +1,45 @@
+# Agent Lightning Comprehension Q&A Agent Requirements
+
+# Core Agent Lightning Framework
+agentlightning>=0.1.0
+
+# OpenAI for LLM calls
+openai>=1.0.0
+
+# OpenTelemetry for instrumentation
+opentelemetry-api>=1.20.0
+opentelemetry-sdk>=1.20.0
+
+# Framework Integration Support (Optional - install as needed)
+
+# LangChain
+langchain>=0.1.0
+langchain-openai>=0.0.2
+
+# AutoGen
+pyautogen>=0.2.0
+
+# CrewAI
+crewai>=0.1.0
+
+# LangGraph
+langgraph>=0.0.1
+
+# Additional utilities
+dataclasses>=0.6  # For Python < 3.7
+typing-extensions>=4.0.0
+
+# Development and testing
+pytest>=7.0.0
+pytest-asyncio>=0.21.0
+black>=23.0.0
+flake8>=6.0.0
+
+# Data processing
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Optional: For advanced text processing
+nltk>=3.8.0
+sentence-transformers>=2.2.0  # For semantic search
+faiss-cpu>=1.7.4  # For vector similarity search

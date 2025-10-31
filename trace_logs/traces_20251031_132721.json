@@ -1,0 +1,51 @@
+{
+  "session_id": "20251031_132721",
+  "created_at": "2025-10-31T13:27:23.049310",
+  "total_traces": 2,
+  "traces": [
+    {
+      "session_id": "20251031_132721",
+      "timestamp": "2025-10-31T13:27:23.046972",
+      "trace_info": {
+        "name": "process_question",
+        "trace_id": "d55550ddf315e641d157ff5b44b998b3",
+        "span_id": "149ae4c744a2aa93",
+        "parent_id": "c3efd53bdff73643"
+      },
+      "timing": {
+        "start_time": "1761897442689189400",
+        "end_time": "1761897443046972600",
+        "duration_ms": 357.78
+      },
+      "attributes": {
+        "answer": "Groq provides ultra-fast LLM (Large Language Model) inference.",
+        "reward": 0.0,
+        "model": "llama-3.3-70b-versatile"
+      },
+      "status": "StatusCode.UNSET"
+    },
+    {
+      "session_id": "20251031_132721",
+      "timestamp": "2025-10-31T13:27:23.046972",
+      "trace_info": {
+        "name": "interactive_qa_session",
+        "trace_id": "d55550ddf315e641d157ff5b44b998b3",
+        "span_id": "c3efd53bdff73643",
+        "parent_id": null
+      },
+      "timing": {
+        "start_time": "1761897442689189400",
+        "end_time": "1761897443046972600",
+        "duration_ms": 357.78
+      },
+      "attributes": {
+        "session_id": "20251031_132721",
+        "question": "What does Groq provide?",
+        "question_type": "factual",
+        "context_length": 92,
+        "final_reward": 0.0
+      },
+      "status": "StatusCode.UNSET"
+    }
+  ]
+}

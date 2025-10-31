@@ -1,0 +1,51 @@
+{
+  "session_id": "20251031_143016",
+  "created_at": "2025-10-31T14:30:17.679288",
+  "total_traces": 2,
+  "traces": [
+    {
+      "session_id": "20251031_143016",
+      "timestamp": "2025-10-31T14:30:17.678294",
+      "trace_info": {
+        "name": "process_question",
+        "trace_id": "8db1de74aff7149d7a1c1fd7f65b6962",
+        "span_id": "2c8d6a12fd8b04e7",
+        "parent_id": "ba0608173542b24f"
+      },
+      "timing": {
+        "start_time": "1761901217337879700",
+        "end_time": "1761901217678294000",
+        "duration_ms": 340.41
+      },
+      "attributes": {
+        "answer": "Agent Lightning is a training framework by Microsoft Research for optimizing AI agents through reinforcement learning.",
+        "reward": 0.0,
+        "model": "llama-3.3-70b-versatile"
+      },
+      "status": "StatusCode.UNSET"
+    },
+    {
+      "session_id": "20251031_143016",
+      "timestamp": "2025-10-31T14:30:17.678294",
+      "trace_info": {
+        "name": "interactive_qa_session",
+        "trace_id": "8db1de74aff7149d7a1c1fd7f65b6962",
+        "span_id": "ba0608173542b24f",
+        "parent_id": null
+      },
+      "timing": {
+        "start_time": "1761901217337879700",
+        "end_time": "1761901217678294000",
+        "duration_ms": 340.41
+      },
+      "attributes": {
+        "session_id": "20251031_143016",
+        "question": "What is Agent Lightning?",
+        "question_type": "factual",
+        "context_length": 118,
+        "final_reward": 0.0
+      },
+      "status": "StatusCode.UNSET"
+    }
+  ]
+}
